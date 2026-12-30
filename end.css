@@ -44,6 +44,14 @@ nav a:hover {
     background: linear-gradient(135deg, #dceeff, #b5dcff);
 }
 
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #dceeff, #b5dcff);
+}
+
+
 .hero h1 {
     color: #123b67;
     font-size: 40px;
