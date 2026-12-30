@@ -169,6 +169,15 @@ footer p {
     border-radius: 6px;
     transition: 0.3s;
 }
+.button {
+    display: inline-block;
+    background: #1769aa;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
 
 
     */ waxa aanu nahay teamka ugu fariidsan fasalka we are heros in the class/*
