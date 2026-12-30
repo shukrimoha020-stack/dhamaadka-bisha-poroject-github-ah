@@ -1,10 +1,11 @@
 ```css
-/* General Styling */
+*/shu she is the best/*
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     background: #f4f7fb;
     color: #333;
+
 }
 
 /* Header */
@@ -29,9 +30,11 @@ nav a {
     font-size: 16px;
     transition: 0.3s;
 }
+*/shu she the best/*
 
 nav a:hover {
     color: #80caff;
+    corner-block-end-shape: initial;
 }
 
 /* Hero Section */
@@ -45,6 +48,8 @@ nav a:hover {
     color: #123b67;
     font-size: 40px;
     margin-bottom: 15px;
+    margin-left: 0cm;
+    border-color: #dceeff;
 }
 
 .hero p {
@@ -82,7 +87,13 @@ main h2 {
     font-size: 30px;
     margin-bottom: 30px;
     color: antiquewhite;
+    border-color: #80caff;
+    corner-block-end-shape: if();
+    counter-reset: ;
+
 }
+
+
 
 /* Cards */
 .cards {
@@ -147,7 +158,18 @@ footer p {
 
     .card {
         width: 80%;
-    }
+    
+    }/* Button */
+.button {
+    display: inline-block;
+    background: #1769aa;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
 
     */ waxa aanu nahay teamka ugu fariidsan fasalka we are heros in the class/*
     */ butucuow and sheikh xabiibi waa gabdho cuno aad u jacel hadaysan wax cunin waa suxayaan/*
